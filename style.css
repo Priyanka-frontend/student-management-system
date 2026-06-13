@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+nav{
+    background:black;
+    color:white;
+    padding:20px;
+}
+
+.container{
+    padding:20px;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.search-box input{
+    flex:1;
+    padding:12px;
+    font-size:18px;
+}
+
+.search-box button{
+    padding:12px 30px;
+    background:black;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.btn-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.btn-container button{
+    flex:1;
+    min-width:150px;
+    padding:12px;
+    background:black;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:30px;
+}
+
+th,td{
+    border:1px solid #999;
+    padding:12px;
+    text-align:left;
+}
+
+th{
+    background:#ddd;
+}
+
+.student-name{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.student-name img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
